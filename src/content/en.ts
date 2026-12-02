@@ -79,6 +79,15 @@ export const en: Dictionary = {
       links: [{ label: "Read the thesis (PDF, German)", href: thesisPdf }],
     },
     {
+      title: "Droplie",
+      context: "Independent project",
+      period: "2026",
+      summary:
+        "A geography learning app: countries, flags, capitals, outlines and maps in short rounds. A learning path per continent repeats each place at the right time, and eight daily games, friends and leaderboards keep people coming back. It runs as a web app in six languages with optional accounts, progress sync across devices and a subscription. Android and iOS apps are in preparation.",
+      stack: ["React", "TypeScript", "D3", "Supabase", "Stripe", "Capacitor"],
+      links: [{ label: "droplie.com", href: "https://droplie.com" }],
+    },
+    {
       title: "NodeRegrets",
       context: "Independent project",
       period: "2026",

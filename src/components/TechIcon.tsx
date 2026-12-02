@@ -1,4 +1,6 @@
 import {
+  siCapacitor,
+  siD3,
   siDocker,
   siExpress,
   siFlask,
@@ -20,6 +22,8 @@ import {
   siPytorch,
   siReact,
   siRedux,
+  siStripe,
+  siSupabase,
   siTailwindcss,
   siTensorflow,
   siThreedotjs,
@@ -53,6 +57,7 @@ const ICONS: Record<string, Icon> = {
   "React Native": siReact,
   "React Three Fiber": siThreedotjs,
   MUI: siMui,
+  D3: siD3,
   Redux: siRedux,
   "Tailwind CSS": siTailwindcss,
   "Node.js": siNodedotjs,
@@ -73,6 +78,9 @@ const ICONS: Record<string, Icon> = {
   GitHub: siGithub,
   GitLab: siGitlab,
   Postman: siPostman,
+  Supabase: siSupabase,
+  Stripe: siStripe,
+  Capacitor: siCapacitor,
 };
 
 export default function TechIcon({ name }: { name: string }) {
