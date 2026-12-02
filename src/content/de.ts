@@ -85,7 +85,7 @@ export const de: Dictionary = {
       context: "Eigenes Projekt",
       period: "2026",
       summary:
-        "Eine Geografie-Lern-App: Länder, Flaggen, Hauptstädte, Umrisse und Karten in kurzen Runden. Ein Lernpfad je Kontinent wiederholt jeden Ort zur richtigen Zeit, und acht Tagesspiele, Freunde und Ranglisten sorgen dafür, dass man wiederkommt. Sie läuft als Web-App in sechs Sprachen, mit optionalem Konto, Fortschritt auf allen Geräten und einem Abo. Apps für Android und iOS sind in Vorbereitung.",
+        "Eine Geografie-Lern-App: Länder, Flaggen, Hauptstädte, Umrisse und Karten in kurzen Runden. Ein Lernpfad je Kontinent wiederholt jeden Ort zur richtigen Zeit, und acht Tagesspiele, Freunde und Ranglisten sorgen dafür, dass man wiederkommt. Plattformübergreifend aus einer Codebasis gebaut, mit optionalem Konto, Fortschritt auf allen Geräten und einem Abo.",
       stack: ["React", "TypeScript", "D3", "Supabase", "Stripe", "Capacitor"],
       links: [{ label: "droplie.com", href: "https://droplie.com" }],
     },

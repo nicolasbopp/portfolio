@@ -83,7 +83,7 @@ export const en: Dictionary = {
       context: "Independent project",
       period: "2026",
       summary:
-        "A geography learning app: countries, flags, capitals, outlines and maps in short rounds. A learning path per continent repeats each place at the right time, and eight daily games, friends and leaderboards keep people coming back. It runs as a web app in six languages with optional accounts, progress sync across devices and a subscription. Android and iOS apps are in preparation.",
+        "A geography learning app: countries, flags, capitals, outlines and maps in short rounds. A learning path per continent repeats each place at the right time, and eight daily games, friends and leaderboards keep people coming back. Built cross-platform from a single codebase, with optional accounts, progress that syncs across devices and a subscription.",
       stack: ["React", "TypeScript", "D3", "Supabase", "Stripe", "Capacitor"],
       links: [{ label: "droplie.com", href: "https://droplie.com" }],
     },
